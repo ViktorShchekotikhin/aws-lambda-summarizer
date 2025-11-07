@@ -1,0 +1,28 @@
+{
+  "name": "aws-lambda-summarizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "ts-node src/run.ts",
+    "run": "ts-node src/run.ts",
+    "classify": "ts-node src/run.ts --input sample/emails.json --mode classify --log-level INFO",
+    "summarize": "ts-node src/run.ts --input sample/emails.json --mode summarize --log-level INFO"
+  },
+  "dependencies": {
+    "minimist": "^1.2.8",
+    "pino": "^9.14.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.157",
+    "@types/minimist": "^1.2.5",
+    "@types/node": "^20.19.24",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

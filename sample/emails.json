@@ -1,0 +1,6 @@
+[
+    { "id": 1, "subject": "Invoice #1234 overdue", "body": "Dear customer, your payment is overdue by 7 days. Please remit at your earliest convenience." },
+    { "id": 2, "subject": "Weekly engineering sync", "body": "Agenda: deployments, on-call rotation, and API error budget." },
+    { "id": 3, "subject": "Company retreat announcement", "body": "We invite you to the annual offsite. HR will follow up with travel details and marketing will prep the brand workshop." },
+    { "id": 4, "subject": "", "body": " " }
+]
